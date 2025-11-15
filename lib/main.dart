@@ -1,4 +1,6 @@
 import 'package:book_lib/libraryview.dart';
+import 'package:book_lib/list_page.dart';
+import 'package:book_lib/stats_page.dart';
 import 'package:flutter/material.dart';
 import 'package:native_widgets/native_widgets.dart';
 
@@ -30,7 +32,11 @@ class _MainAppState extends State<MainApp> {
           ),
           Visibility(
             visible: selectedIndex == 1,
-            child: Text("test"),
+            child: StatsPage(),
+          ),
+          Visibility(
+            visible: selectedIndex == 2,
+            child: ListsPage(),
           ),
           Column(
             mainAxisAlignment: MainAxisAlignment.end,
