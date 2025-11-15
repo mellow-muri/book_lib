@@ -9,8 +9,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  csv: ^6.0.0
-  collection: ^1.19.1
+  native_widgets:
+    git:
+      url: https://github.com/truePhilipp/native_widgets.git
 
 dev_dependencies:
   flutter_test:
