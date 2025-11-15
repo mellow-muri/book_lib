@@ -21,11 +21,13 @@ class _LibraryViewState extends State<LibraryView> {
           IconButton(
             icon: const Icon(Icons.zoom_out_rounded),
             tooltip: 'Make the books smaller',
-            onPressed: booksPerRow != 10 ? () {
-              setState(() {
-                booksPerRow++;
-              });
-            } : null,
+            onPressed: booksPerRow != 10
+                ? () {
+                    setState(() {
+                      booksPerRow++;
+                    });
+                  }
+                : null,
           ),
           IconButton(
             icon: const Icon(Icons.zoom_out_map_rounded),
@@ -154,7 +156,7 @@ class BookListViewEntry extends StatelessWidget {
       onTap: () {
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => BookPage(book: book))  
+          MaterialPageRoute(builder: (context) => BookPage(book: book))
         );
       },
       child: Column(
